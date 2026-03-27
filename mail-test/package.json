@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "nodemailer": "^7.0.9"
+    "nodemailer": "^8.0.4"
   }
 }
